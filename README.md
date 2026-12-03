@@ -8,7 +8,7 @@ Nuqra is a silver jewelry brand. This digital marketing project showcases its pi
 
 ## Team Members
 
-Nada, Nedaa, Noran, Mohamed, Rawan, and Karim.
+Nada, Nedaa, Noran, Mohamed, Rawan, and Kariem.
 
 ## Work Plan
 
